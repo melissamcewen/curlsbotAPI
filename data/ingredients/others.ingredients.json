@@ -777,6 +777,18 @@
       "categories": ["other_emollients"]
     },
     {
+      "name": "C13-16 Isoparaffin",
+      "id": "c13_16_isoparaffin",
+      "synonyms": ["C13-16 Isoalkane"],
+      "categories": ["other_emollients"],
+      "description": "A lightweight emollient that helps to soften and smooth hair without leaving a greasy residue. Often used as a silicone-alternative. If you co-wash only it may leave buildup, but should not be a problem if you use shampoo. It may be petroleum or plant derived, there is no way to know by the ingredient list alone.",
+      "references": [
+        {
+          "id": "73"
+        }
+      ]
+    },
+    {
       "name": "Triethylhexanoin",
       "id": "triethylhexanoin",
       "categories": ["other_emollients"]

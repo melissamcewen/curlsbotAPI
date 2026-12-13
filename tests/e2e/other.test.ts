@@ -10,7 +10,7 @@ import {
 /* THESE ARE PRODUCTION TESTS USE THE DATA IN src/data/bundledData.ts */
 
 const list = `some essential oil, sulfated castor oil, cetearyl
-alcohol, Isopropanolamine, polyquat 1, 1, C10-40 Isoalkylamidopropylethyldimonium Ethosulfate, c20-22 alcohols, paraffinum liquidum`;
+alcohol, Isopropanolamine, polyquat 1, 1, C10-40 Isoalkylamidopropylethyldimonium Ethosulfate, c20-22 alcohols, paraffinum liquidum, C13-16 Isoparaffin`;
 
 describe('Handling of other ingredients under the default system', () => {
   const analyzer = new Analyzer({
@@ -32,6 +32,7 @@ describe('Handling of other ingredients under the default system', () => {
       'c10-40 isoalkylamidopropylethyldimonium ethosulfate',
       'c20-22 alcohols',
       'paraffinum liquidum',
+      'c13-16 isoparaffin',
     ]);
   });
  it('should not include 1 as an ingredient', () => {
@@ -92,6 +93,12 @@ describe('Handling of other ingredients under the default system', () => {
         category: 'light_oils',
         status: 'caution',
         reason: 'no_mineral_oil',
+      },
+      {
+        normalized: 'c13-16 isoparaffin',
+        ingredientId: 'c13_16_isoparaffin',
+        category: 'light_oils',
+        status: 'ok',
       },
 
     ];

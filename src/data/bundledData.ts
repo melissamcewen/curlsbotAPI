@@ -3548,6 +3548,26 @@ export const defaultDatabase: IngredientDatabase = {
       "status": "ok",
       "group": "others"
     },
+    "c13_16_isoparaffin": {
+      "name": "C13-16 Isoparaffin",
+      "id": "c13_16_isoparaffin",
+      "synonyms": [
+        "C13-16 Isoalkane"
+      ],
+      "categories": [
+        "other_emollients"
+      ],
+      "description": "A lightweight emollient that helps to soften and smooth hair without leaving a greasy residue. Often used as a silicone-alternative. If you co-wash only it may leave buildup, but should not be a problem if you use shampoo. It may be petroleum or plant derived, there is no way to know by the ingredient list alone.",
+      "references": [
+        {
+          "url": "https://www.paulaschoice.it/en/c13-16-isoalkane/ingredient-c-13-16-isoalkane.html",
+          "title": "Paula's Choice: C13-16 Isoalkane",
+          "type": "industry"
+        }
+      ],
+      "status": "warning",
+      "group": "others"
+    },
     "triethylhexanoin": {
       "name": "Triethylhexanoin",
       "id": "triethylhexanoin",
@@ -5269,7 +5289,7 @@ export const defaultDatabase: IngredientDatabase = {
       "id": "petroleum_oils",
       "name": "Petroleum Oils",
       "group": "oils",
-      "description": "These are petroleum based ingredients that are often avoided for their build up potential as well as their petro-based origin."
+      "description": "These are petroleum based ingredients that some avoid due to their petroleum origin, but are considered harmless by cosmetic chemists. "
     },
     "film_forming_humectants": {
       "id": "film_forming_humectants",
