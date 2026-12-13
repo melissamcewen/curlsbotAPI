@@ -3565,7 +3565,7 @@ export const defaultDatabase: IngredientDatabase = {
           "type": "industry"
         }
       ],
-      "status": "warning",
+      "status": "ok",
       "group": "others"
     },
     "triethylhexanoin": {

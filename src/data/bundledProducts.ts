@@ -201,7 +201,7 @@ export const defaultProductDatabase: ProductDatabase = {
         "frizzbot": {
           "simple_humectants_number": 3,
           "film_forming_humectants_number": 2,
-          "emollients_number": 9,
+          "emollients_number": 8,
           "simple_humectants": [
             "Glycerin",
             "Butylene glycol",
@@ -216,7 +216,6 @@ export const defaultProductDatabase: ProductDatabase = {
             "Cetyl Alcohol",
             "Behentrimonium Chloride",
             "Cetrimonium Chloride",
-            "Paraffin Wax",
             "Avocado Oil",
             "Acrylates Copolymer",
             "Amodimethicone",
@@ -226,7 +225,7 @@ export const defaultProductDatabase: ProductDatabase = {
         },
         "porosity": {
           "high": 100,
-          "low": 36
+          "low": 56
         },
         "sebderm": {
           "hasTriggers": true,
@@ -235,11 +234,6 @@ export const defaultProductDatabase: ProductDatabase = {
               "id": "cetearyl_alcohol",
               "name": "Cetearyl Alcohol",
               "reason": "This specific fatty alcohol can feed Malassezia yeast"
-            },
-            {
-              "id": "paraffin_wax",
-              "name": "Paraffin Wax",
-              "reason": "Can create a barrier that traps moisture and heat, promoting yeast growth"
             },
             {
               "id": "avocado_oil",
